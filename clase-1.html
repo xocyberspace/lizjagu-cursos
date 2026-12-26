@@ -1463,7 +1463,7 @@ const FOR = [
 const CASA = document.documentElement.dataset.casa;
 function inicio() {
   const g = geo(M8);
-  pantalla(`<div class="pg ini"><div class=top>${CASA ? `<a class=vo href="${CASA}" aria-label="Todos los cursos">${FLE}</a>` : ''}${LOGO}<span>Clase 1</span></div><h1>Patrón plano de blusa básica</h1><p class=g>Cuatro formas de practicar la misma clase. En todas son los mismos pasos y las mismas medidas.</p>
+  pantalla(`<div class="pg ini"><div class=top>${CASA ? `<a class=vo href="${CASA}" aria-label="Volver al inicio">${FLE}</a>` : ''}${LOGO}<span>Clase 1</span></div><h1>Patrón plano de blusa básica</h1><p class=g>Cuatro formas de practicar la misma clase. En todas son los mismos pasos y las mismas medidas.</p>
   ${FOR.map((e, i) => `<button class="fo f${i + 1}" data-r=${e.r}><div class=vi></div><span><b>${e.n}</b><small>${e.d}</small></span></button>`).join('')}
   <button class=et data-r=diccionario><span><b>Diccionario</b><small>${Object.values(GLO).filter((e, i, a) => a.indexOf(e) == i).length} palabras de la clase, explicadas</small></span></button><button class=et data-r=confirmar><span><b>Por confirmar con Lizjagu</b><small>Lo que no se dice en los videos</small></span></button></div>`);
   $$('[data-r]').forEach(b => b.onclick = () => va(b.dataset.r)); const V = $$('.fo .vi');
